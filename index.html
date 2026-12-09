@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
+	<meta name="description" content="This is the home page introducing Sofia Simons, a worker and student in logistics">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+	<link rel="stylesheet" href="style.css">
+	<title>Sofia Simons Portfolio :: Index</title>
+</head>
+<body>
+	<header>
+		<img src="images/logo.png" alt="logo" height="100" width="300" alt="girl reading a book" class="img-fluid logo">
+	</header>
+	<nav>
+  		<ul>
+    		<li><a href="index.html">Home</a></li>
+    		<li><a href="resume.html">Resume</a></li>
+    		<li><a href="projects.html">Projects</a></li>
+    		<li><a href="game.html">Game</a></li>
+  		</ul>
+	</nav>
+	<!--The hero image is placed in between end nav and opening main so it can be full width-->
+	<div class="home-hero">
+		<h1>Welcome to my Portfolio!</h1>
+	</div>	
+	<main>
+		<div class="container-fluid">
+		  	<div class="row align-items-center">
+		    	<div class="col-md-6">
+
+		    		<h1>About Me</h1>
+
+		    		<p class="text-box">My name is Sofia Simons and I am majoring in Supply Chain Logistics at Saint Paul College. My planned graduation date is May 2028. I am taking business classes along with a web fundamentals class, which is where I learned how to make this website! I believe this skill could also help me success in my anticipated career working in logistics. <br><br>
+
+					Although I am just starting my education here at Saint Paul College, I have a couple years of experience working for a logistics company. I am proficent in EDI, inventory control, shipping/receiving and customer serivce! I am excited to further my education in an area that I am familiar with and know that I enjoy.<br><br>
+
+					A few of my hobbies/interests are gaming, reading, and spending time outside like playing badminton or going for a walk!<br><br>
+
+					The picture to your right is an example of how I spend my free time. I love nature (not so much pictures though) and even better if I have a book with me!</p>
+		    	</div>
+		    	<div class="col-md-6">
+		      		<img src="images/self.jpg" height="667" width="500" alt="photo of Sofia sitting outside on a rock by the river" class="self-photo img-fluid">
+		    	</div>
+		  	</div>
+		  	<hr class="wide">
+
+		    <div class="row">
+		      <div class="col-sm-10">
+		      	<p class="baking">I also love to bake, here are a few things I make most often!</p>
+		      </div>
+		    </div>
+		    <div class="row">
+		    	<div class="col-sm-12">
+		    		<div class="gallery">
+
+					    <!-- Big preview image. Starts out matching the first thumbnail below. -->
+					    <div class="preview">
+					        <img id="preview" src="images/cinnamon.jpg" alt="a bunch of iced cinnamon rolls on table"  height="600" width="800"/>
+					    </div>
+
+					    <!-- Clickable thumbnails. Clicking one swaps the preview image above. -->
+					    <div class="gallery-thumbnails">
+
+
+					        <img onclick="document.getElementById('preview').src = document.getElementById('img1').src; document.getElementById('preview').alt = document.getElementById('img1').alt;" id="img1" src="images/cinnamon.jpg" alt="a bunch of iced cinnamon rolls on table" />
+
+					        <img onclick="document.getElementById('preview').src = document.getElementById('img2').src; document.getElementById('preview').alt = document.getElementById('img2').alt;" id="img2" src="images/banana.jpg" alt="fresh banana bread sliced" />
+
+					        <img onclick="document.getElementById('preview').src = document.getElementById('img3').src; document.getElementById('preview').alt = document.getElementById('img3').alt;" id="img3" src="images/brownie.jpg" alt="Gooey brownies drizzled in chocolate sauce" />
+
+					        <img onclick="document.getElementById('preview').src = document.getElementById('img4').src; document.getElementById('preview').alt = document.getElementById('img4').alt;" id="img4" src="images/cookie.jpg" alt="freshly baked chocolate chip cookies with a glass of milk" />
+
+					        <img onclick="document.getElementById('preview').src = document.getElementById('img5').src; document.getElementById('preview').alt = document.getElementById('img5').alt;" id="img5" src="images/muffin.jpg" alt="a plate of fluffy blueberry muffins" />
+	    				</div>
+	    			</div>
+		    	</div>
+		    </div>
+	  	</div>
+
+		  	<hr class="wide">
+		  	<div class="footer-style">
+		  	<div class="row align-items-center">
+		     	<div class="col-md-3" align="center">
+		     		<i class="fa fa-address-book" aria-hidden="true"></i>
+		     		<h3> Resume </h3>
+		     		<p> Learn more about me and my skills by checking out my resume!</p>
+		     		<a href="resume.html" class="btn">Learn More</a>
+		     	</div>
+		     	<div class="col-md-3" align="center">	
+					<i class="fa fa-bookmark" aria-hidden="true"></i>
+					<h3>Portfolio</h3>
+					<p>My portfolio includes more information and projects I've completed</p>
+					<a href="index.html" class="btn">Learn More</a>
+		     	</div>
+		     	<div class="col-md-3" align="center">
+					<i class="fa fa-gamepad" aria-hidden="true"></i>
+					<h3>JavaScript Game</h3>
+					<p> Play my own custom version of the W3 Schools JavaScript game!</p>
+					<a href="game.html" class="btn">Learn More</a>
+		     	</div>
+		     	<div class="col-md-3" align="center">
+					<i class="fa fa-github" aria-hidden="true"></i>
+					<h3>Github</h3>
+					<p> Come check me out on Github and see how I made this website!</p>
+					<a href="game.html" class="btn">Learn More</a>
+		     	</div>
+			</div>
+			</div>
+		</div>
+
+	</main>
+	<footer>
+		<div class="container-fluid">
+			<div class="row font-footer">
+				<div class="col-md-4">
+					<a href="https://github.com/feeyahh"><i class="fa fa-github" aria-hidden="true"></i></a>
+					<h3>My Github</h3>
+				</div>
+				<div class="col-md-4">
+					<a href="mailto:sroses2005@gmail.com"><i class="fa fa-envelope" aria-hidden="true"></i></a>
+					<h3>Email me!</h3>
+				</div>
+				<div class="col-md-4">
+					<a href="https://www.linkedin.com/in/sofia-simons-7b0a142b7/"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
+					<h3>Connect on LinkedIn</h3>
+				</div>
+			</div>
+		</div>
+		<small class="footer-name">&copy; 2026 Sofia Simons. All rights reserved. </small>
+	</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
