@@ -1,0 +1,302 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+body {
+  font-family: "Open Sans", sans-serif;
+  margin: 0;
+  background-color:#fcdede ;
+}
+.logo{
+  margin: 0 auto;
+  display: block;
+  max-width: 300px;
+}
+/* Website Links except the nav */
+
+a:link{
+  color: gray;
+}
+a:visited{
+  color: pink;
+}
+a:hover{
+  color: purple;
+}
+a:active{
+  color: blue;
+}
+nav{
+  text-align: center;
+  background-color: pink;
+  border-top: #fae1e1 3px solid;
+  border-bottom: #fae1e1 3px solid;
+}
+nav ul{
+  list-style-type: none;
+  padding: 0;
+  margin: 8px 0;
+}
+nav li{
+  display:inline;
+  padding: 10px;
+}
+nav a{
+  text-decoration:none;
+}
+/* contrasting colors for pink background */
+nav a:link{
+  color:white;
+}
+nav a:visited{
+  color:white;
+}
+nav a:hover{
+  color:#0094a1;
+}
+nav a:active{
+  color:#fae1e1;
+}
+.home-hero{
+  background-image: url(images/background.jpg);
+  background-size: cover;
+}
+.home-hero h1{
+  font-family: "outfit", sans-serif;
+  color: #fae1e1;
+  font-size: 60px;
+  text-shadow: 3px 3px 3px grey;
+  text-align: center;
+  padding: 50px 0;
+  margin: 0;
+}
+.myButton{
+  background-color:#fca7a7 ;
+  color: white;
+  padding: 8px;
+}
+.self-photo{
+  border: #0094a1 5px solid;
+}
+h1{
+  font-family: "playfair display", serif;
+  font-size: 4em;
+  color: #0094a1;
+ }
+canvas {
+  display: block;
+  margin: 0 auto;
+}
+.game-controls{
+  text-align: center;
+}
+h2{
+  color:#fca7a7;
+  border-bottom: 3px solid #fca7a7;
+}
+.projects{
+  color: black;
+  border: #fca7a7 3px solid;
+  background-color: white;
+  text-align: center;
+}
+h3{
+  color:#d99c9c;
+}
+main {
+	max-width: 800px;
+	margin: 20px auto;
+	padding: 10px;
+}
+.text-box{
+  border: 3px #FFABB9 solid;
+  padding: 5px;
+  background-color: #FFA1B1;
+}
+hr.wide {
+  border: none;
+  border-top: 2px solid #FF617D;
+  width: 80%;
+  margin: 2em auto;
+}
+/* CSS for my github link in resume */
+a.html-link{
+  color: gray;
+}
+a.html-link:link{
+  color: gray;
+}
+a.html-link:visited{
+  color: teal;
+}
+a.html-link:hover{
+  color: black;
+}
+a.html-link:active{
+  color: white;
+}
+.baking {
+  color: white;
+  font-size: 1.5em;
+  text-align: center;
+  border: solid 3px #0094a1 ;
+  background-color: #0094a1;
+}
+/* CSS for the JavaScript photo gallery */
+.gallery .preview{
+    width: 100%;
+    height: auto;
+}
+
+.gallery .gallery-thumbnails {
+    margin: 0 auto;
+    text-align: center;
+}
+
+.gallery .gallery-thumbnails img {
+    width: 100px;
+    height: 75px;
+    margin: 3px 10px 10px 0;
+}
+
+.gallery .gallery-thumbnails img:hover {
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+.gallery .preview img#preview {
+    padding: 1px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto !important;
+    display: block !important;
+}
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #0094a1;
+  color: #FFFFFF;
+  text-decoration: none;
+  border-radius: 6px;
+}
+.btn:hover {
+  background-color: #427070;
+  color: white;
+  text-decoration: none;
+}
+.puppy{
+  display: block;
+  margin: 0 auto;
+  box-shadow: 15px 16px 9px -4px rgba(0,0,0,0.25);
+}
+.best-in-show{
+  margin-top: 40px;
+  margin-bottom: 40px;
+  background-color:#fca7a7 ;
+  padding: 7px;
+  font-family: "Agrave Pro", cursive;
+
+}
+.row p{
+  font-size: 1.3em;
+}
+.email p{
+  border: 3px white solid;
+  background-color:#fca7a7 ;
+  padding: 4px;
+}
+.self-list{
+  border: 3px white solid;
+  background-color:#fca7a7 ;
+}
+.self-list h2{
+  color: #0094a1;
+  text-align: center;
+}
+.experience{
+  border: 3px white solid;
+  background-color:#fca7a7 ;
+}
+.experience h2{
+  color: #0094a1;
+  text-align: center;
+}
+.experience h3{
+  color: white;
+  text-align: center;
+}
+.timeline{
+  color: #874d68;
+}
+.education{
+  border: 3px white solid;
+  background-color:#fca7a7 ;  
+}
+.education h2{
+  color: #0094a1;
+  text-align: center;
+}
+.education h3{
+  color: white;
+  text-align: center;
+}
+.graduation{
+  color:#874d68 ;
+  text-align: center;
+}
+.footer-style{
+  background-color:#fca7a7;
+}
+.footer-style h3{
+  color: white;
+}
+footer{
+  text-align: center;
+  background-color: #ffc0cb;
+  clear: both;
+}
+.font-footer h3{
+  color: #0094a1;
+}
+/*footer link not sure how to change this?? whats the correct class?? */
+i.fa{
+  color:#0094a1 ;
+  font-size: 3em;
+}
+i.fa hover{
+  color: white ;
+}
+i.fa link{
+  color: #0094a1 ;
+}
+i.fa visited{
+  color: #0094a1 ;
+}
+i.fa active{
+  color: black ;
+}
+/*CSS without a media query--applies to all sizes unless overridden*/
+/* CSS Adjustments for Tablets */
+@media only screen and (max-width: 1024px) {
+  h1{
+    font-size: 1.8em;
+  }
+}
+/* CSS Adjustments for Smartphones */
+@media only screen and (max-width: 768px) {
+  h1{
+    font-size: 1.5em;
+  }
+}
+/* Game button switching for mobile */
+.mobile {
+    display: none;
+}
+@media only screen and (max-width: 768px) {
+    .desktop {
+        display: none;
+    }
+    .mobile {
+        display: block;
+        touch-action: manipulation;
+    }
+}
